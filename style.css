@@ -72,6 +72,7 @@ a.card:hover .go::after{margin-left:.9em}
 .bio .lead{font-weight:600;color:var(--ink);margin-bottom:20px}
 .bio h3{font-size:1.5rem;margin:44px 0 14px}
 .bio .tags{margin-top:24px}
+.fam{width:100%;margin-top:40px;border:1px solid var(--line);border-radius:16px}
 .cta{margin-top:44px;padding:32px clamp(22px,3.4vw,36px);background:var(--yellow);border-radius:16px}
 .bio .cta h3{font-size:1.35rem;margin:0 0 20px}
 .cta div{display:flex;flex-wrap:wrap;gap:12px}
