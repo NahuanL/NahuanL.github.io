@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troca de senha do PicPay Card | Nahuan Lins</title>
+<meta name="description" content="Case de redesenho da troca de senha do PicPay Card, da análise heurística às telas de erro.">
+<link rel="canonical" href="https://nahuanl.github.io/troca-de-senha/">
+<link rel="alternate" hreflang="pt-BR" href="https://nahuanl.github.io/troca-de-senha/">
+<link rel="alternate" hreflang="en" href="https://nahuanl.github.io/en/card-pin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Troca de senha do PicPay Card | Nahuan Lins">
+<meta property="og:description" content="Case de redesenho da troca de senha do PicPay Card, da análise heurística às telas de erro.">
+<meta property="og:url" content="https://nahuanl.github.io/troca-de-senha/">
+<meta property="og:image" content="https://nahuanl.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/">Nahuan Lins</a>
+<nav aria-label="Principal"><a href="/#projetos">Projetos</a><a class="opt" href="/#sobre">Sobre</a><a href="/#contato">Contato</a></nav>
+<a class="lang" href="/en/card-pin/" lang="en" hreflang="en" aria-label="Read this page in English">EN</a>
+</div></header>
+<main id="conteudo" class="case">
+<div class="chero dark"><div class="wrap"><a class="back" href="/#projetos">Voltar aos projetos</a><h1>Troca de senha do cartão em três passos, com saída para cada erro</h1><p class="lead">O fluxo antigo pedia senha atual, senha nova, confirmação e senha do app, sem avisar antes. Era o 7º motivo de ligações sobre o cartão de débito, com 2,32% do total.</p><dl class="facts"><div><dt>Empresa</dt><dd>PicPay</dd></div><div><dt>Papel</dt><dd>Product Designer Pleno</dd></div><div><dt>Período</dt><dd>dez 2021 a mai 2022</dd></div><div><dt>Time</dt><dd>Eu, PM e UX Writer</dd></div></dl><div class="strip"><img src="/img/senha-atual.png" width="526" height="936" alt="Passo 1: senha atual"><img src="/img/senha-nova.png" width="526" height="936" alt="Passo 2: nova senha"><img src="/img/senha-sucesso.png" width="526" height="936" alt="Senha alterada"><img src="/img/senha-tentativa.png" width="526" height="936" alt="Aviso de última tentativa"></div></div></div>
+<section class="wrap"><div class="body"><h2>Como descobri o problema</h2><p>Comecei pelos motivos de ligação da central e por uma análise heurística do fluxo. A aparência ia bem. O problema aparecia quando algo dava errado: prevenção, recuperação e ajuda tiveram as piores notas.</p><ul class="bars" aria-label="Notas da análise heurística, de 0 a 10"><li style="padding:8px 0"><div class="l"><span>Visibilidade do status do sistema</span><b>10</b></div><div class="t"><i style="width:100%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Correspondência com o mundo real</span><b>10</b></div><div class="t"><i style="width:100%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Estética e design minimalista</span><b>9</b></div><div class="t"><i style="width:90%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Consistência e padrões</span><b>8</b></div><div class="t"><i style="width:80%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Liberdade e controle do usuário</span><b>7</b></div><div class="t"><i style="width:70%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Reconhecer em vez de lembrar</span><b>7</b></div><div class="t"><i style="width:70%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Flexibilidade e eficiência</span><b>5</b></div><div class="t"><i style="width:50%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Prevenção de erros</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li><li style="padding:8px 0"><div class="l"><span>Ajuda para se recuperar de erros</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li><li style="padding:8px 0"><div class="l"><span>Ajuda e documentação</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li></ul><p>Duas hipóteses guiaram o redesenho: a pessoa confunde a senha do app com a do cartão, e não sabe o que vai precisar até dar de cara com cada etapa.</p></div></section>
+<section class="wrap"><div class="body"><h2>Três decisões</h2>
+<div class="dec"><h3>Mostrar o caminho em todas as telas</h3><dl><dt>Em vez de</dt><dd>uma tela de abertura explicando os três passos, como no primeiro rascunho.</dd><dt>Porque</dt><dd>a explicação ficava para trás assim que a pessoa avançava.</dd><dt>Fiz</dt><dd>um indicador de passo fixo no topo, do começo ao fim.</dd></dl></div>
+<div class="dec"><h3>Dizer de qual senha se trata</h3><dl><dt>Em vez de</dt><dd>contar que a pessoa soubesse a diferença.</dd><dt>Porque</dt><dd>o PicPay tem duas senhas e a pessoa usa as duas no mesmo app.</dd><dt>Fiz</dt><dd>textos com a UX Writer que explicam onde aquela senha é usada, como “nas maquininhas e caixas eletrônicos”.</dd></dl></div>
+<div class="dec"><h3>Dar uma saída para cada erro</h3><dl><dt>Em vez de</dt><dd>desenhar só o caminho em que a pessoa lembra a senha.</dd><dt>Porque</dt><dd>quem esqueceu a senha não precisa de mais uma tentativa, precisa criar outra.</dd><dt>Fiz</dt><dd>aviso antes do bloqueio, atalho para criar nova senha e caminhos próprios para cartão bloqueado ou ainda não entregue.</dd></dl></div>
+</div></section>
+<section class="wrap"><h2>Do rascunho à versão final</h2>
+<figure><div class="map light" tabindex="0" role="region" aria-label="Fluxograma"><img src="/img/senha-fluxograma.png" width="2000" height="590" alt="Fluxograma da troca de senha com todas as decisões do sistema" loading="lazy"></div><figcaption>Primeiro, o fluxograma com tudo o que o sistema precisa decidir. <a href="/img/senha-fluxograma.png">Abrir em tamanho maior</a></figcaption></figure>
+<figure><div class="map" tabindex="0" role="region" aria-label="Rascunho"><img src="/img/senha-rascunho.png" width="1600" height="1087" alt="Rascunho das telas, com abertura explicando os três passos" loading="lazy"></div><figcaption>Depois, o rascunho, ainda com a tela de abertura.</figcaption></figure>
+<figure><ul class="shots4 three">
+<li><img src="/img/senha-digitos.png" width="526" height="936" alt="Criar nova senha com os quatro últimos números do cartão" loading="lazy"><p><b>Esqueci a senha</b>Os quatro últimos números do cartão bastam para começar.</p></li>
+<li><img src="/img/senha-tentativa.png" width="526" height="936" alt="Aviso de última tentativa" loading="lazy"><p><b>Última tentativa</b>A pessoa sabe que vai bloquear e pode criar uma senha nova.</p></li>
+<li><img src="/img/senha-chegou.png" width="526" height="936" alt="Cartão ainda não entregue" loading="lazy"><p><b>Cartão a caminho</b>Sem cartão em mãos, o fluxo leva para o rastreio.</p></li>
+</ul></figure>
+<figure><div class="map" tabindex="0" role="region" aria-label="Mapa final"><img src="/img/senha-mapa.png" width="1800" height="1740" alt="Mapa final das telas, com fluxo principal e exceções" loading="lazy"></div><figcaption>A versão final, com as exceções mapeadas. <a href="/img/senha-mapa.png">Abrir em tamanho maior</a></figcaption></figure></section>
+<section class="wrap"><div class="body"><h2>Resultado</h2><p>O fluxo entrou em produção em 2022. A meta era reduzir ligações na central e abandono no funil. Saí do PicPay em junho daquele ano, então não trago aqui números de depois do lançamento.</p></div></section>
+<section class="wrap"><div class="body"><h2>O que eu faria diferente</h2><p>Combinaria com o time, antes da entrega, quem acompanharia ligações e abandono e por quanto tempo. O problema nasceu de um dado, e o resultado também deveria terminar em um.</p></div></section>
+<div class="next"><a href="/wms/"><div class="wrap"><span>Próximo case</span><h2>O tempo de separação de pedidos grandes caiu 82,5% no WMS do Grupo Boticário</h2></div></a></div>
+</main>
+<footer><div class="wrap"><span>© 2026 Nahuan Lins do Nascimento</span><span>Santo André, São Paulo</span></div></footer>
+</body>
+</html>

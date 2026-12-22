@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PicPay Card PIN change | Nahuan Lins</title>
+<meta name="description" content="Redesign of the PicPay Card PIN change, from heuristic analysis to error screens.">
+<link rel="canonical" href="https://nahuanl.github.io/en/card-pin/">
+<link rel="alternate" hreflang="pt-BR" href="https://nahuanl.github.io/troca-de-senha/">
+<link rel="alternate" hreflang="en" href="https://nahuanl.github.io/en/card-pin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PicPay Card PIN change | Nahuan Lins">
+<meta property="og:description" content="Redesign of the PicPay Card PIN change, from heuristic analysis to error screens.">
+<meta property="og:url" content="https://nahuanl.github.io/en/card-pin/">
+<meta property="og:image" content="https://nahuanl.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/en/">Nahuan Lins</a>
+<nav aria-label="Main"><a href="/en/#projetos">Work</a><a class="opt" href="/en/#sobre">About</a><a href="/en/#contato">Contact</a></nav>
+<a class="lang" href="/troca-de-senha/" lang="pt-BR" hreflang="pt-BR" aria-label="Ler esta página em português">PT</a>
+</div></header>
+<main id="conteudo" class="case">
+<div class="chero dark"><div class="wrap"><a class="back" href="/en/#projetos">Back to work</a><h1>Changing the card PIN in three steps, with a way out of every error</h1><p class="lead">The old flow asked for current PIN, new PIN, confirmation and app password, with no warning. It was the 7th top reason for debit card calls, 2.32% of the total.</p><dl class="facts"><div><dt>Company</dt><dd>PicPay</dd></div><div><dt>Role</dt><dd>Mid-level Product Designer</dd></div><div><dt>Period</dt><dd>Dec 2021 to May 2022</dd></div><div><dt>Team</dt><dd>Me, a PM and a UX Writer</dd></div></dl><div class="strip"><img src="/img/senha-atual.png" width="526" height="936" alt="Step 1: current PIN"><img src="/img/senha-nova.png" width="526" height="936" alt="Step 2: new PIN"><img src="/img/senha-sucesso.png" width="526" height="936" alt="PIN changed"><img src="/img/senha-tentativa.png" width="526" height="936" alt="Last-attempt warning"></div></div></div>
+<section class="wrap"><div class="body"><h2>How I found the problem</h2><p>I started from call center reasons and a heuristic analysis of the flow. The look was fine. The problem showed up when something went wrong: prevention, recovery and help got the lowest scores.</p><ul class="bars" aria-label="Heuristic analysis scores, 0 to 10"><li style="padding:8px 0"><div class="l"><span>Visibility of system status</span><b>10</b></div><div class="t"><i style="width:100%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Match with the real world</span><b>10</b></div><div class="t"><i style="width:100%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Aesthetic and minimalist design</span><b>9</b></div><div class="t"><i style="width:90%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Consistency and standards</span><b>8</b></div><div class="t"><i style="width:80%"></i></div></li><li style="padding:8px 0"><div class="l"><span>User control and freedom</span><b>7</b></div><div class="t"><i style="width:70%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Recognition rather than recall</span><b>7</b></div><div class="t"><i style="width:70%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Flexibility and efficiency</span><b>5</b></div><div class="t"><i style="width:50%"></i></div></li><li style="padding:8px 0"><div class="l"><span>Error prevention</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li><li style="padding:8px 0"><div class="l"><span>Help recovering from errors</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li><li style="padding:8px 0"><div class="l"><span>Help and documentation</span><b>4</b></div><div class="t"><i style="width:40%;background:var(--yellow)"></i></div></li></ul><p>Two hypotheses guided the redesign: people mix up the app password and the card PIN, and don’t know what they’ll need until they hit each step.</p></div></section>
+<section class="wrap"><div class="body"><h2>Three decisions</h2>
+<div class="dec"><h3>Show the path on every screen</h3><dl><dt>Instead of</dt><dd>an opening screen explaining the three steps, as in the first draft.</dd><dt>Because</dt><dd>the explanation was left behind as soon as the person moved on.</dd><dt>I did</dt><dd>a step indicator fixed at the top, from start to finish.</dd></dl></div>
+<div class="dec"><h3>Say which PIN it is</h3><dl><dt>Instead of</dt><dd>assuming people knew the difference.</dd><dt>Because</dt><dd>PicPay has two passwords and people use both in the same app.</dd><dt>I did</dt><dd>copy, with the UX Writer, that explains where that PIN is used, such as “on card machines and ATMs”.</dd></dl></div>
+<div class="dec"><h3>Give every error a way out</h3><dl><dt>Instead of</dt><dd>designing only the path where people remember the PIN.</dd><dt>Because</dt><dd>someone who forgot the PIN doesn’t need another try, they need a new one.</dd><dt>I did</dt><dd>a warning before the block, a shortcut to create a new PIN, and dedicated paths for blocked or undelivered cards.</dd></dl></div>
+</div></section>
+<section class="wrap"><h2>From draft to final version</h2>
+<figure><div class="map light" tabindex="0" role="region" aria-label="Flowchart"><img src="/img/senha-fluxograma.png" width="2000" height="590" alt="PIN change flowchart with every system decision" loading="lazy"></div><figcaption>First, the flowchart with everything the system has to decide. <a href="/img/senha-fluxograma.png">Open larger</a></figcaption></figure>
+<figure><div class="map" tabindex="0" role="region" aria-label="Draft"><img src="/img/senha-rascunho.png" width="1600" height="1087" alt="Draft screens, with an opening screen explaining the three steps" loading="lazy"></div><figcaption>Then the draft, still with the opening screen.</figcaption></figure>
+<figure><ul class="shots4 three">
+<li><img src="/img/senha-digitos.png" width="526" height="936" alt="Create a new PIN with the last four card digits" loading="lazy"><p><b>Forgot PIN</b>The last four card digits are enough to start.</p></li>
+<li><img src="/img/senha-tentativa.png" width="526" height="936" alt="Last-attempt warning" loading="lazy"><p><b>Last attempt</b>People know it will block and can create a new PIN.</p></li>
+<li><img src="/img/senha-chegou.png" width="526" height="936" alt="Card not delivered yet" loading="lazy"><p><b>Card on its way</b>With no card in hand, the flow leads to tracking.</p></li>
+</ul></figure>
+<figure><div class="map" tabindex="0" role="region" aria-label="Final map"><img src="/img/senha-mapa.png" width="1800" height="1740" alt="Final screen map with main flow and exceptions" loading="lazy"></div><figcaption>The final version, with exceptions mapped. <a href="/img/senha-mapa.png">Open larger</a></figcaption></figure></section>
+<section class="wrap"><div class="body"><h2>Results</h2><p>The flow went live in 2022. The goal was fewer call center contacts and less funnel abandonment. I left PicPay in June that year, so I don’t have post-launch numbers to show here.</p></div></section>
+<section class="wrap"><div class="body"><h2>What I would do differently</h2><p>I would agree with the team, before delivery, on who would track calls and abandonment and for how long. The problem started from a number, and the result should have ended in one too.</p></div></section>
+<div class="next"><a href="/en/wms/"><div class="wrap"><span>Next case</span><h2>Picking time for large orders fell 82.5% in Grupo Boticário’s WMS</h2></div></a></div>
+</main>
+<footer><div class="wrap"><span>© 2026 Nahuan Lins do Nascimento</span><span>Santo André, São Paulo</span></div></footer>
+</body>
+</html>
